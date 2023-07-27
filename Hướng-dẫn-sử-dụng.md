@@ -2,11 +2,11 @@
 
 ***
 
-**Xin chào, thì bài wiki này mình sẽ hướng dẫn cách sử dụng phần mềm này để tạo ra QR Code nha >.< **
+**Xin chào, thì bài wiki này mình sẽ hướng dẫn cách sử dụng phần mềm này để tạo ra QR Code nha >.<**
 
 ![image](https://github.com/mahiru7229/python-qr-code-generator/assets/110292918/30ed48b5-3e34-46b6-868d-745e2a740035)
 
-**Đầu tiên, các bạn sẽ nhập nội dung cần chuyển thành QR Code vào đây (mọi thứ, kể cả trang web): **
+**Đầu tiên, các bạn sẽ nhập nội dung cần chuyển thành QR Code vào đây (mọi thứ, kể cả trang web):**
 
 ![image](https://github.com/mahiru7229/python-qr-code-generator/assets/110292918/c9a6d1b6-5986-4c7e-82f1-f95569cc76d2)
 
@@ -14,7 +14,7 @@
 
 ![image](https://github.com/mahiru7229/python-qr-code-generator/assets/110292918/16671734-1180-4db5-aa2c-eca9b695c48b)
 
-**Sẽ có một hộp thoại bật lên như thế này, bạn chọn nơi để lưu file ảnh QR Code: **
+**Sẽ có một hộp thoại bật lên như thế này, bạn chọn nơi để lưu file ảnh QR Code:**
 
 ![image](https://github.com/mahiru7229/python-qr-code-generator/assets/110292918/8d4198fc-2fde-4629-9ec3-07a64ba2af6f)
 
